@@ -1,3 +1,5 @@
+DEPRECATED - This repository has been archived and is no longer maintained. The code is provided for historical reference and may contain unpatched or unknown vulnerabilities. It should not be used in production systems.
+
 # Introduction
 
 The Wide-Area Biodecon Resource Estimation Tool (WABRET) estimates the cost and time associated with a remediation effort following the release of a biological agent in human-usable indoor, outdoor, and underground areas. The WABRET utilizes a vairety of equations to calculate the cost and time associated with seven components of the decontamination process, including:
